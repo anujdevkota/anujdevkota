@@ -33,8 +33,10 @@ My interests include otology, rhinology, temporal bone anatomy, mastoid surgery,
 
 A professional academic and patient friendly ENT portfolio.
 
+Official website hosted on Vercel: https://anujdevkota.vercel.app
+
 Website  
-https://anujdevkota.github.io
+https://anujdevkota.vercel.app
 
 ### ENT patient education
 
@@ -51,7 +53,7 @@ A structured collection of publications, academic interests and collaboration to
 ## Connect
 
 Website  
-https://anujdevkota.github.io
+https://anujdevkota.vercel.app
 
 ORCID  
 https://orcid.org/0000-0001-8188-399X
@@ -65,3 +67,4 @@ anujdevkota@gmail.com
 ## Medical disclaimer
 
 The educational content shared here is for general information only. It does not replace consultation with a qualified medical professional. For urgent symptoms or emergencies, please seek immediate medical care.
+
